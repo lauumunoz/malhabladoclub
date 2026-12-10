@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Malhablado Club",
+  "short_name": "Malhablado",
+  "description": "365 días de mala hostia",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8eddb",
+  "theme_color": "#f5a0b7",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    }
+  ]
+}
