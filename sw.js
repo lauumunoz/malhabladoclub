@@ -1,4 +1,4 @@
-const CACHE_NAME = 'malhablado-club-v42-1';
+const CACHE_NAME = 'malhablado-club-v43-1';
 const APP_FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 self.addEventListener('install', event => {event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));});
 self.addEventListener('activate', event => {event.waitUntil(Promise.all([caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('malhablado-club-') && key !== CACHE_NAME).map(key => caches.delete(key)))),self.clients.claim()]));});
