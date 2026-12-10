@@ -9,7 +9,7 @@ permissions:
   id-token: write
 concurrency:
   group: github-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   deploy:
     environment:
@@ -27,6 +27,8 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      - name: Esperar disponibilidad de archivos
+        run: sleep 20
       - name: Publicar web
         id: deployment
         uses: actions/deploy-pages@v4
